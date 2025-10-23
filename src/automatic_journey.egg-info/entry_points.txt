@@ -1,0 +1,2 @@
+[console_scripts]
+automatic-journey = automatic_journey.cli:main
