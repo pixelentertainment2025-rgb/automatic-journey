@@ -1,0 +1,38 @@
+Metadata-Version: 2.4
+Name: automatic-journey
+Version: 0.1.0
+Summary: Run declarative YAML journeys with pluggable steps
+Author: Cursor Agent
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: click>=8.1
+Requires-Dist: pyyaml>=6.0.1
+Requires-Dist: requests>=2.31
+Provides-Extra: dev
+Requires-Dist: pytest>=7.4; extra == "dev"
+Requires-Dist: pytest-mock>=3.12; extra == "dev"
+Requires-Dist: requests-mock>=1.11; extra == "dev"
+
+# automatic-journey
+
+A tiny Python CLI to run declarative YAML "journeys" made of steps like `log`, `wait`, and `http`.
+
+## Install
+
+```bash
+pip install -e .[dev]
+```
+
+## Usage
+
+```bash
+automatic-journey examples/hello.yml --var name=Alice
+```
+
+## Develop
+
+Run tests:
+
+```bash
+pytest
+```

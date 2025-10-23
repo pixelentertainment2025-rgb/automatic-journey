@@ -1,0 +1,7 @@
+steps:
+  - log: { message: "Hello, {{name}}" }
+  - wait: { seconds: 0.01 }
+  - http:
+      method: GET
+      url: "https://example.com"
+      expect: { status: 200 }
