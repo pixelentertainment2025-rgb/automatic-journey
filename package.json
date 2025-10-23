@@ -1,0 +1,26 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:headed": "PWTEST_HEADED=1 playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pixelentertainment2025-rgb/automatic-journey.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pixelentertainment2025-rgb/automatic-journey/issues"
+  },
+  "homepage": "https://github.com/pixelentertainment2025-rgb/automatic-journey#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}
